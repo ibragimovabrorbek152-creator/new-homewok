@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.box{
+    width: 100%;
+    height: 100vh;
+    background-color: darkolivegreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.box-card{
+    width: 200px;
+    height: 250px;
+    background-color: crimson;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    border-radius: 32px;
+}
+
+.first:hover{
+    background-color: aqua;
+    font-size: 90px;
+    font-family: cursive;
+}
+
+.second:hover{
+    background-color: chocolate;
+    border-radius: 10px;
+}
+
+.third:hover{
+    background-color: black;
+    color: blueviolet;
+    font-size: 50px;
+    border-radius: 150px;
+}
+
+.fourth:hover{
+    background-color: darkslategrey;
+    color: blue;
+    border-radius: 200px;
+}
+
+.fifth:hover{
+    background-color: darkred;
+    color: deeppink;
+    font-size: 150px;
+    
+}
+
+.sixth:hover{
+    background-color: cornsilk;
+    color: darkgrey;
+    font-family: cursive;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.seventh:hover{
+    background-color: chartreuse;
+    color: aqua;
+    border-radius: 105px;
+}
+
+.eighth:hover{
+    background-color: blueviolet;
+    color: cadetblue;
+    font-size: 280px;
+}
